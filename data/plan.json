@@ -1,0 +1,270 @@
+{
+  "challenge": {
+    "name": "No Sugar 30",
+    "startDate": "2026-05-18",
+    "endDate": "2026-06-26",
+    "totalWeekdays": 30,
+    "servings": 2,
+    "leftoverStrategy": "Cook dinner for 2 servings; pack 2 lunches for next day when meal travels well."
+  },
+  "preferences": {
+    "exclusions": ["feta", "cottage cheese", "frittata", "green beans", "chickpeas", "tofu", "chicken breast", "white meat chicken", "olives"],
+    "darkMeatOnly": true,
+    "drinks": ["Coffee with oat milk + cinnamon", "Hot green tea", "Cold hibiscus tea"]
+  },
+  "rules": {
+    "weekdays": "Strict no added sugar",
+    "weekends": "Mindful — log what you ate",
+    "tuesdays": "Cafe Java — Avocado Java (2 eggs over medium, sliced tomato, avocado slice, oak-nut toast)"
+  },
+  "notes": {
+    "calories": "Per-serving estimates from USDA FoodData Central + common-portion data. Total for the meal = per-serving x 2.",
+    "ounces": "Raw uncooked weights unless noted. Cook from raw; chicken thighs lose ~25% weight when cooked."
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "label": "Week 1 · May 18–22",
+      "shoppingDay": "Sat 2026-05-16 or Sun 2026-05-17",
+      "dates": ["2026-05-18", "2026-05-19", "2026-05-20", "2026-05-21", "2026-05-22"],
+      "days": [
+        {
+          "day": "Mon", "date": "2026-05-18",
+          "breakfast": { "name": "Scrambled eggs with avocado", "portion": "3 eggs + ½ avocado per person", "kcal": 380, "p": 22, "c": 9, "f": 28, "note": "Cook eggs in 1 tsp olive oil." },
+          "lunch":     { "name": "Chicken thigh Caesar salad (no croutons)", "portion": "6 oz raw boneless thigh + 3 cups romaine + 2 tbsp dressing", "kcal": 520, "p": 38, "c": 8, "f": 36, "note": "Grill or pan-sear thighs; check dressing label for sugar." },
+          "dinner":    { "name": "Grilled salmon with asparagus", "portion": "6 oz salmon + 8 oz asparagus per person", "kcal": 480, "p": 40, "c": 9, "f": 30, "note": "Cook 2 extra portions of salmon for Wed lunch leftover." }
+        },
+        {
+          "day": "Tue", "date": "2026-05-19",
+          "breakfast": { "name": "Cafe Java — Avocado Java", "portion": "Restaurant order", "kcal": 560, "p": 24, "c": 28, "f": 38, "note": "Out of house — not in grocery list." },
+          "lunch":     { "name": "Tuna salad lettuce wraps with avocado & cherry tomato", "portion": "2 cans (5 oz each) tuna + ½ avocado + 8 cherry tomatoes per person", "kcal": 420, "p": 36, "c": 10, "f": 26, "note": "Bind with 1 tbsp olive-oil mayo; check label for sugar." },
+          "dinner":    { "name": "Chicken thigh stir-fry with broccoli & bell peppers", "portion": "6 oz raw thigh + 8 oz broccoli + 1 bell pepper per person", "kcal": 460, "p": 35, "c": 18, "f": 26, "note": "Use coconut aminos instead of soy/teriyaki to dodge sugar." }
+        },
+        {
+          "day": "Wed", "date": "2026-05-20",
+          "breakfast": { "name": "Greek yogurt with chia seeds & berries", "portion": "1 cup plain whole-milk Greek yogurt + 1 tbsp chia + ½ cup mixed berries per person", "kcal": 280, "p": 18, "c": 22, "f": 12, "note": "Plain unsweetened — sugar hides in flavored yogurt." },
+          "lunch":     { "name": "Salmon salad leftover (from Mon dinner)", "portion": "Reheat Monday's extra salmon over greens + olive oil + lemon", "kcal": 460, "p": 38, "c": 6, "f": 30, "note": "Leftover salmon, room temp ok." },
+          "dinner":    { "name": "Baked cod with roasted Brussels sprouts", "portion": "6 oz cod + 8 oz Brussels per person", "kcal": 380, "p": 36, "c": 14, "f": 18, "note": "Roast Brussels at 425°F 25 min." }
+        },
+        {
+          "day": "Thu", "date": "2026-05-21",
+          "breakfast": { "name": "Baked eggs with tomatoes & herbs (shakshuka-style, no bread)", "portion": "3 eggs + 1 cup diced tomato per person", "kcal": 320, "p": 21, "c": 14, "f": 20, "note": "One skillet for both servings." },
+          "lunch":     { "name": "Chicken thigh with roasted sweet potatoes", "portion": "6 oz raw thigh + 6 oz sweet potato per person", "kcal": 520, "p": 35, "c": 32, "f": 24, "note": "Use leftover thighs from Tue stir-fry batch if cooked extra." },
+          "dinner":    { "name": "Beef steak with sautéed mushrooms", "portion": "8 oz ribeye or sirloin + 6 oz cremini mushrooms per person", "kcal": 620, "p": 48, "c": 6, "f": 44, "note": "Cook 1 extra steak portion for Fri lunch." }
+        },
+        {
+          "day": "Fri", "date": "2026-05-22",
+          "breakfast": { "name": "Green smoothie — almond milk, spinach, flax, ½ banana", "portion": "1 cup unsweetened almond milk + 2 cups spinach + 1 tbsp flax + ½ banana per person", "kcal": 220, "p": 8, "c": 22, "f": 11, "note": "½ banana keeps sugar low — skip if strict." },
+          "lunch":     { "name": "Steak salad leftover (from Thu dinner)", "portion": "Sliced leftover steak over greens + olive oil + lemon", "kcal": 480, "p": 40, "c": 6, "f": 32, "note": "Eat cold or briefly warm in skillet." },
+          "dinner":    { "name": "Cauliflower rice with chicken thigh & veggies", "portion": "6 oz raw thigh + 1 ½ cups cauli rice + ½ bell pepper per person", "kcal": 440, "p": 34, "c": 14, "f": 26, "note": "Freeze 2 portions for week-3 freezer day." }
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "label": "Week 2 · May 25–29",
+      "shoppingDay": "Sat 2026-05-23 or Sun 2026-05-24",
+      "dates": ["2026-05-25", "2026-05-26", "2026-05-27", "2026-05-28", "2026-05-29"],
+      "days": [
+        {
+          "day": "Mon", "date": "2026-05-25",
+          "breakfast": { "name": "Steel-cut oats with walnuts & berries", "portion": "½ cup dry oats + 2 tbsp walnuts + ½ cup berries per person", "kcal": 360, "p": 12, "c": 48, "f": 14, "note": "No added sugar — cinnamon for flavor." },
+          "lunch":     { "name": "Shrimp & quinoa salad", "portion": "6 oz shrimp + ½ cup dry quinoa + 2 cups greens per person", "kcal": 440, "p": 36, "c": 32, "f": 16, "note": "Lemon-olive-oil dressing." },
+          "dinner":    { "name": "Grilled shrimp with zucchini noodles", "portion": "6 oz shrimp + 1 large zucchini per person", "kcal": 340, "p": 35, "c": 12, "f": 16, "note": "Spiralize or buy pre-cut zoodles." }
+        },
+        {
+          "day": "Tue", "date": "2026-05-26",
+          "breakfast": { "name": "Cafe Java — Avocado Java", "portion": "Restaurant order", "kcal": 560, "p": 24, "c": 28, "f": 38, "note": "Out of house." },
+          "lunch":     { "name": "Turkey lettuce wraps with avocado", "portion": "5 oz ground turkey thigh + ½ avocado + butter lettuce per person", "kcal": 420, "p": 32, "c": 8, "f": 28, "note": "Use dark-meat ground turkey if available." },
+          "dinner":    { "name": "Chicken thigh with mashed cauliflower", "portion": "6 oz raw thigh + 1 cup mashed cauli per person", "kcal": 460, "p": 35, "c": 12, "f": 28, "note": "Mash cauli with 1 tbsp butter + garlic." }
+        },
+        {
+          "day": "Wed", "date": "2026-05-27",
+          "breakfast": { "name": "Omelette with cheddar & bell peppers", "portion": "3 eggs + 1 oz cheese + ½ bell pepper per person", "kcal": 380, "p": 24, "c": 6, "f": 28, "note": "" },
+          "lunch":     { "name": "Grilled zucchini & chicken thigh skewers", "portion": "6 oz raw thigh + 1 zucchini per person", "kcal": 440, "p": 35, "c": 10, "f": 28, "note": "Marinate in olive oil + garlic + lemon." },
+          "dinner":    { "name": "Baked turkey thigh with roasted carrots", "portion": "8 oz turkey thigh + 6 oz carrots per person", "kcal": 480, "p": 38, "c": 18, "f": 26, "note": "Cook 1 extra portion for Thu lunch." }
+        },
+        {
+          "day": "Thu", "date": "2026-05-28",
+          "breakfast": { "name": "Poached eggs on whole-grain toast", "portion": "2 eggs + 1 slice 100% whole-grain bread per person", "kcal": 320, "p": 18, "c": 22, "f": 16, "note": "Check bread label — must have no added sugar." },
+          "lunch":     { "name": "Turkey & carrot leftover bowl (from Wed)", "portion": "Reheat Wed dinner over arugula", "kcal": 460, "p": 36, "c": 14, "f": 26, "note": "Add lemon + olive oil." },
+          "dinner":    { "name": "Garlic shrimp with sautéed spinach", "portion": "6 oz shrimp + 4 cups spinach per person", "kcal": 320, "p": 34, "c": 8, "f": 18, "note": "Lots of garlic, finish with lemon." }
+        },
+        {
+          "day": "Fri", "date": "2026-05-29",
+          "breakfast": { "name": "Green smoothie with almond butter", "portion": "1 cup almond milk + 2 cups spinach + 1 tbsp almond butter + ½ banana per person", "kcal": 280, "p": 9, "c": 22, "f": 18, "note": "" },
+          "lunch":     { "name": "Greek-style salad with chicken thigh", "portion": "6 oz cooked thigh + 3 cups greens + cucumber + tomato per person", "kcal": 460, "p": 36, "c": 12, "f": 30, "note": "No feta, no olives — use red onion + oregano + lemon." },
+          "dinner":    { "name": "Pork chops with grilled vegetables", "portion": "8 oz bone-in pork chop + 1 ½ cups mixed veg per person", "kcal": 540, "p": 42, "c": 14, "f": 34, "note": "Sugar-free spice rub." }
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "label": "Week 3 · Jun 1–5",
+      "shoppingDay": "Sat 2026-05-30 or Sun 2026-05-31",
+      "dates": ["2026-06-01", "2026-06-02", "2026-06-03", "2026-06-04", "2026-06-05"],
+      "days": [
+        {
+          "day": "Mon", "date": "2026-06-01",
+          "breakfast": { "name": "Almond-flour pancakes with blueberries", "portion": "½ cup almond flour + 2 eggs (batch) + ½ cup blueberries", "kcal": 380, "p": 16, "c": 18, "f": 28, "note": "No syrup — top with butter + cinnamon." },
+          "lunch":     { "name": "Beef & broccoli stir-fry (dark meat alt: thigh ok too)", "portion": "6 oz flank or sirloin + 8 oz broccoli per person", "kcal": 480, "p": 40, "c": 14, "f": 26, "note": "Coconut aminos, no sugar sauces." },
+          "dinner":    { "name": "Roasted chicken thighs with rosemary & garlic", "portion": "8 oz bone-in thigh + 1 cup roasted veg per person", "kcal": 560, "p": 38, "c": 10, "f": 38, "note": "Cook 2 extra thighs for Wed lunch." }
+        },
+        {
+          "day": "Tue", "date": "2026-06-02",
+          "breakfast": { "name": "Cafe Java — Avocado Java", "portion": "Restaurant order", "kcal": 560, "p": 24, "c": 28, "f": 38, "note": "Out of house." },
+          "lunch":     { "name": "Grilled turkey thigh with sautéed spinach", "portion": "6 oz turkey thigh + 4 cups spinach per person", "kcal": 380, "p": 36, "c": 6, "f": 22, "note": "" },
+          "dinner":    { "name": "Baked tilapia with steamed broccoli", "portion": "6 oz tilapia + 8 oz broccoli per person", "kcal": 320, "p": 36, "c": 10, "f": 14, "note": "Lemon + butter + dill." }
+        },
+        {
+          "day": "Wed", "date": "2026-06-03",
+          "breakfast": { "name": "Egg muffins with spinach", "portion": "3 mini muffins per person (6 eggs in batch)", "kcal": 280, "p": 22, "c": 4, "f": 18, "note": "Batch on Sunday — freezer friendly." },
+          "lunch":     { "name": "Roasted thigh leftover (from Mon)", "portion": "Reheat Mon's extra thighs over greens", "kcal": 520, "p": 36, "c": 8, "f": 36, "note": "" },
+          "dinner":    { "name": "Turkey meatballs with zucchini noodles", "portion": "5 oz ground turkey thigh + 1 large zucchini per person", "kcal": 440, "p": 34, "c": 12, "f": 26, "note": "Make sugar-free marinara — check Rao's or homemade." }
+        },
+        {
+          "day": "Thu", "date": "2026-06-04",
+          "breakfast": { "name": "Greek yogurt with flax & pumpkin seeds", "portion": "1 cup plain yogurt + 1 tbsp flax + 1 tbsp pepitas per person", "kcal": 260, "p": 18, "c": 14, "f": 14, "note": "" },
+          "lunch":     { "name": "Cabbage slaw with grilled shrimp", "portion": "6 oz shrimp + 2 cups shredded cabbage per person", "kcal": 360, "p": 34, "c": 12, "f": 18, "note": "Apple-cider-vinegar dressing." },
+          "dinner":    { "name": "Grilled steak with roasted asparagus", "portion": "8 oz sirloin + 8 oz asparagus per person", "kcal": 580, "p": 46, "c": 8, "f": 42, "note": "" }
+        },
+        {
+          "day": "Fri", "date": "2026-06-05",
+          "breakfast": { "name": "Boiled eggs with avocado & salsa", "portion": "3 eggs + ½ avocado + 2 tbsp salsa per person", "kcal": 340, "p": 20, "c": 12, "f": 24, "note": "Check salsa label — many have added sugar." },
+          "lunch":     { "name": "Salmon salad with arugula & lemon", "portion": "6 oz cooked salmon + 3 cups arugula per person", "kcal": 460, "p": 38, "c": 6, "f": 30, "note": "Use frozen salmon thawed Wed night." },
+          "dinner":    { "name": "Chicken thigh with avocado salsa", "portion": "6 oz raw thigh + ½ avocado + ¼ cup diced tomato per person", "kcal": 480, "p": 35, "c": 10, "f": 32, "note": "" }
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "label": "Week 4 · Jun 8–12",
+      "shoppingDay": "Sat 2026-06-06 or Sun 2026-06-07",
+      "dates": ["2026-06-08", "2026-06-09", "2026-06-10", "2026-06-11", "2026-06-12"],
+      "days": [
+        {
+          "day": "Mon", "date": "2026-06-08",
+          "breakfast": { "name": "Chia pudding with almond milk & berries", "portion": "3 tbsp chia + 1 cup almond milk + ½ cup berries per person", "kcal": 280, "p": 8, "c": 22, "f": 16, "note": "Soak overnight Sunday." },
+          "lunch":     { "name": "Lentil salad with roasted vegetables", "portion": "½ cup dry lentils + 1 ½ cups roasted veg per person", "kcal": 420, "p": 20, "c": 50, "f": 14, "note": "Lemon-olive-oil dressing." },
+          "dinner":    { "name": "Eggplant lasagna with ricotta", "portion": "1 large eggplant + 1 cup ricotta + sugar-free marinara — split 2 servings", "kcal": 520, "p": 28, "c": 24, "f": 34, "note": "Use Rao's marinara or check label." }
+        },
+        {
+          "day": "Tue", "date": "2026-06-09",
+          "breakfast": { "name": "Cafe Java — Avocado Java", "portion": "Restaurant order", "kcal": 560, "p": 24, "c": 28, "f": 38, "note": "Out of house." },
+          "lunch":     { "name": "Chicken thigh with avocado & salsa", "portion": "6 oz cooked thigh + ½ avocado + 2 tbsp salsa per person", "kcal": 460, "p": 34, "c": 10, "f": 30, "note": "" },
+          "dinner":    { "name": "Salmon with roasted sweet potatoes", "portion": "6 oz salmon + 6 oz sweet potato per person", "kcal": 500, "p": 38, "c": 28, "f": 24, "note": "Cook 1 extra salmon for Wed lunch." }
+        },
+        {
+          "day": "Wed", "date": "2026-06-10",
+          "breakfast": { "name": "Turkey & egg breakfast wrap", "portion": "3 eggs + 2 oz turkey + 1 low-carb tortilla per person", "kcal": 380, "p": 28, "c": 14, "f": 22, "note": "Pick a tortilla with no added sugar." },
+          "lunch":     { "name": "Salmon leftover salad (from Tue)", "portion": "Tue salmon over greens + lemon + olive oil", "kcal": 460, "p": 38, "c": 6, "f": 30, "note": "" },
+          "dinner":    { "name": "Grilled chicken thigh with stir-fried vegetables", "portion": "6 oz raw thigh + 2 cups mixed veg per person", "kcal": 480, "p": 35, "c": 14, "f": 30, "note": "Coconut aminos." }
+        },
+        {
+          "day": "Thu", "date": "2026-06-11",
+          "breakfast": { "name": "Apple slices with almond butter & cinnamon", "portion": "1 apple + 2 tbsp almond butter per person", "kcal": 280, "p": 7, "c": 30, "f": 16, "note": "Natural fruit sugar — fine for the plan." },
+          "lunch":     { "name": "Roasted vegetables with quinoa", "portion": "½ cup dry quinoa + 1 ½ cups roasted veg per person", "kcal": 360, "p": 12, "c": 50, "f": 12, "note": "" },
+          "dinner":    { "name": "Zucchini noodles with pesto & chicken thigh", "portion": "6 oz cooked thigh + 1 large zucchini + 2 tbsp pesto per person", "kcal": 520, "p": 34, "c": 12, "f": 36, "note": "Check pesto label — most are fine." }
+        },
+        {
+          "day": "Fri", "date": "2026-06-12",
+          "breakfast": { "name": "Fried eggs with spinach & tomato", "portion": "3 eggs + 2 cups spinach + ½ cup tomato per person", "kcal": 320, "p": 21, "c": 8, "f": 22, "note": "" },
+          "lunch":     { "name": "Chicken thigh Caesar salad", "portion": "6 oz cooked thigh + 3 cups romaine + 2 tbsp dressing per person", "kcal": 520, "p": 38, "c": 8, "f": 36, "note": "" },
+          "dinner":    { "name": "Baked chicken thigh with cauliflower mash", "portion": "8 oz bone-in thigh + 1 cup cauli mash per person", "kcal": 540, "p": 38, "c": 12, "f": 36, "note": "" }
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "label": "Week 5 · Jun 15–19",
+      "shoppingDay": "Sat 2026-06-13 or Sun 2026-06-14",
+      "dates": ["2026-06-15", "2026-06-16", "2026-06-17", "2026-06-18", "2026-06-19"],
+      "days": [
+        {
+          "day": "Mon", "date": "2026-06-15",
+          "breakfast": { "name": "Buckwheat porridge with nuts & seeds", "portion": "½ cup dry buckwheat + 2 tbsp mixed nuts + 1 tbsp seeds per person", "kcal": 380, "p": 12, "c": 48, "f": 16, "note": "Cinnamon, no sugar." },
+          "lunch":     { "name": "Tuna salad with avocado & cherry tomato", "portion": "2 cans (5 oz each) tuna + ½ avocado + 8 cherry tomato per person", "kcal": 420, "p": 36, "c": 10, "f": 26, "note": "" },
+          "dinner":    { "name": "Grilled salmon with asparagus", "portion": "6 oz salmon + 8 oz asparagus per person", "kcal": 480, "p": 40, "c": 9, "f": 30, "note": "Cook 1 extra portion for Wed." }
+        },
+        {
+          "day": "Tue", "date": "2026-06-16",
+          "breakfast": { "name": "Cafe Java — Avocado Java", "portion": "Restaurant order", "kcal": 560, "p": 24, "c": 28, "f": 38, "note": "Out of house." },
+          "lunch":     { "name": "Chicken thigh with roasted sweet potato", "portion": "6 oz raw thigh + 6 oz sweet potato per person", "kcal": 520, "p": 35, "c": 32, "f": 24, "note": "" },
+          "dinner":    { "name": "Chicken thigh stir-fry with broccoli & bell peppers", "portion": "6 oz raw thigh + 8 oz broccoli + 1 bell pepper per person", "kcal": 460, "p": 35, "c": 18, "f": 26, "note": "" }
+        },
+        {
+          "day": "Wed", "date": "2026-06-17",
+          "breakfast": { "name": "Grilled mushrooms with eggs & avocado", "portion": "3 eggs + 4 oz cremini + ½ avocado per person", "kcal": 380, "p": 22, "c": 10, "f": 28, "note": "" },
+          "lunch":     { "name": "Salmon leftover salad (from Mon)", "portion": "Mon salmon over greens + olive oil + lemon", "kcal": 460, "p": 38, "c": 6, "f": 30, "note": "" },
+          "dinner":    { "name": "Baked cod with roasted Brussels sprouts", "portion": "6 oz cod + 8 oz Brussels per person", "kcal": 380, "p": 36, "c": 14, "f": 18, "note": "" }
+        },
+        {
+          "day": "Thu", "date": "2026-06-18",
+          "breakfast": { "name": "Scrambled eggs with avocado", "portion": "3 eggs + ½ avocado per person", "kcal": 380, "p": 22, "c": 9, "f": 28, "note": "" },
+          "lunch":     { "name": "Cabbage slaw with grilled shrimp", "portion": "6 oz shrimp + 2 cups cabbage per person", "kcal": 360, "p": 34, "c": 12, "f": 18, "note": "" },
+          "dinner":    { "name": "Beef steak with sautéed mushrooms", "portion": "8 oz sirloin + 6 oz mushrooms per person", "kcal": 620, "p": 48, "c": 6, "f": 44, "note": "Cook 1 extra portion for Fri." }
+        },
+        {
+          "day": "Fri", "date": "2026-06-19",
+          "breakfast": { "name": "Greek yogurt with chia & berries", "portion": "1 cup yogurt + 1 tbsp chia + ½ cup berries per person", "kcal": 280, "p": 18, "c": 22, "f": 12, "note": "" },
+          "lunch":     { "name": "Steak salad leftover (from Thu)", "portion": "Sliced steak over greens + olive oil + lemon", "kcal": 480, "p": 40, "c": 6, "f": 32, "note": "" },
+          "dinner":    { "name": "Cauliflower rice with chicken thigh & veggies", "portion": "6 oz raw thigh + 1 ½ cups cauli rice + ½ bell pepper per person", "kcal": 440, "p": 34, "c": 14, "f": 26, "note": "" }
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "label": "Week 6 · Jun 22–26",
+      "shoppingDay": "Sat 2026-06-20 or Sun 2026-06-21",
+      "dates": ["2026-06-22", "2026-06-23", "2026-06-24", "2026-06-25", "2026-06-26"],
+      "days": [
+        {
+          "day": "Mon", "date": "2026-06-22",
+          "breakfast": { "name": "Steel-cut oats with walnuts & berries", "portion": "½ cup dry oats + 2 tbsp walnuts + ½ cup berries per person", "kcal": 360, "p": 12, "c": 48, "f": 14, "note": "" },
+          "lunch":     { "name": "Turkey lettuce wraps with avocado", "portion": "5 oz ground turkey thigh + ½ avocado per person", "kcal": 420, "p": 32, "c": 8, "f": 28, "note": "" },
+          "dinner":    { "name": "Grilled shrimp with zucchini noodles", "portion": "6 oz shrimp + 1 large zucchini per person", "kcal": 340, "p": 35, "c": 12, "f": 16, "note": "" }
+        },
+        {
+          "day": "Tue", "date": "2026-06-23",
+          "breakfast": { "name": "Cafe Java — Avocado Java", "portion": "Restaurant order", "kcal": 560, "p": 24, "c": 28, "f": 38, "note": "Out of house." },
+          "lunch":     { "name": "Roasted vegetables with quinoa", "portion": "½ cup dry quinoa + 1 ½ cups roasted veg per person", "kcal": 360, "p": 12, "c": 50, "f": 12, "note": "" },
+          "dinner":    { "name": "Chicken thigh with mashed cauliflower", "portion": "6 oz raw thigh + 1 cup mashed cauli per person", "kcal": 460, "p": 35, "c": 12, "f": 28, "note": "" }
+        },
+        {
+          "day": "Wed", "date": "2026-06-24",
+          "breakfast": { "name": "Omelette with cheddar & bell peppers", "portion": "3 eggs + 1 oz cheese + ½ bell pepper per person", "kcal": 380, "p": 24, "c": 6, "f": 28, "note": "" },
+          "lunch":     { "name": "Grilled zucchini & chicken thigh skewers", "portion": "6 oz raw thigh + 1 zucchini per person", "kcal": 440, "p": 35, "c": 10, "f": 28, "note": "" },
+          "dinner":    { "name": "Baked turkey thigh with roasted carrots", "portion": "8 oz turkey thigh + 6 oz carrots per person", "kcal": 480, "p": 38, "c": 18, "f": 26, "note": "Cook 1 extra portion for Thu." }
+        },
+        {
+          "day": "Thu", "date": "2026-06-25",
+          "breakfast": { "name": "Poached eggs on whole-grain toast", "portion": "2 eggs + 1 slice whole-grain bread per person", "kcal": 320, "p": 18, "c": 22, "f": 16, "note": "" },
+          "lunch":     { "name": "Greek-style salad with chicken thigh (no feta, no olives)", "portion": "6 oz cooked thigh + 3 cups greens per person", "kcal": 460, "p": 36, "c": 12, "f": 30, "note": "" },
+          "dinner":    { "name": "Garlic shrimp with sautéed spinach", "portion": "6 oz shrimp + 4 cups spinach per person", "kcal": 320, "p": 34, "c": 8, "f": 18, "note": "" }
+        },
+        {
+          "day": "Fri", "date": "2026-06-26",
+          "breakfast": { "name": "Green smoothie with almond butter", "portion": "1 cup almond milk + 2 cups spinach + 1 tbsp almond butter + ½ banana per person", "kcal": 280, "p": 9, "c": 22, "f": 18, "note": "" },
+          "lunch":     { "name": "Lentil salad with roasted vegetables", "portion": "½ cup dry lentils + 1 ½ cups roasted veg per person", "kcal": 420, "p": 20, "c": 50, "f": 14, "note": "" },
+          "dinner":    { "name": "🎉 Pork chops with grilled vegetables — Day 30 victory dinner", "portion": "8 oz bone-in pork chop + 1 ½ cups veg per person", "kcal": 540, "p": 42, "c": 14, "f": 34, "note": "Celebrate." }
+        }
+      ]
+    }
+  ],
+  "drinksAndSnacks": {
+    "drinksDaily": [
+      { "name": "Coffee with oat milk + cinnamon", "portion": "12 oz coffee + ¼ cup oat milk per person/day", "kcal": 40 },
+      { "name": "Hot green tea", "portion": "1–2 cups/day", "kcal": 0 },
+      { "name": "Cold hibiscus tea", "portion": "1–2 cups/day", "kcal": 0 }
+    ],
+    "snacks": [
+      { "name": "Raw almonds", "portion": "1 oz (~23 almonds)", "kcal": 165 },
+      { "name": "Walnuts", "portion": "1 oz (~14 halves)", "kcal": 185 },
+      { "name": "Apple", "portion": "1 medium", "kcal": 95 },
+      { "name": "Berries (strawberry/blueberry)", "portion": "1 cup", "kcal": 60 },
+      { "name": "Beef jerky (no sugar)", "portion": "1 oz", "kcal": 80, "note": "Look for Chomps, Country Archer no-sugar, or HEB house brand." },
+      { "name": "Hard-boiled egg", "portion": "1 large", "kcal": 70 },
+      { "name": "Sparkling water (LaCroix / Topo Chico)", "portion": "1 can", "kcal": 0 }
+    ]
+  }
+}

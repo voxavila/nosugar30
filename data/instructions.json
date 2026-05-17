@@ -1,0 +1,688 @@
+{
+  "_note": "Keys are lowercased meal names. Frontend looks up by meal.name.toLowerCase(). prep/cook in minutes.",
+
+  "scrambled eggs with avocado": {
+    "prep": 3, "cook": 5,
+    "steps": [
+      "Crack 3 eggs per person into a bowl. Add a pinch of salt and pepper. Whisk until yolks and whites are fully combined.",
+      "Heat 1 tsp olive oil in a non-stick pan over medium-low. Low heat = creamy eggs.",
+      "Pour in eggs. Let them sit 15 seconds, then gently fold with a spatula — pull from edges to center.",
+      "Remove from heat just before fully set (they keep cooking). Plate immediately.",
+      "Slice ½ avocado per person. Fan alongside eggs. Squeeze a little lemon if you have one.",
+      "Optional: a pinch of chili flakes or smoked paprika on top."
+    ]
+  },
+
+  "chicken thigh caesar salad (no croutons)": {
+    "prep": 10, "cook": 14,
+    "steps": [
+      "Pat 6 oz boneless chicken thigh dry. Season both sides with salt, pepper, and garlic powder.",
+      "Heat a cast-iron or heavy skillet over medium-high. Add 1 tsp olive oil.",
+      "Place thighs skin-side down (or smooth-side down if skinless). Press flat with a spatula. Cook 7 min without moving.",
+      "Flip and cook 5–6 min more until internal temp hits 165°F. Rest 3 min before slicing.",
+      "Tear or chop 3 cups romaine per person into a bowl.",
+      "Add 2 tbsp Caesar dressing (Primal Kitchen no-sugar). Toss well.",
+      "Slice chicken and lay on top. No croutons needed — the thigh fat does the work."
+    ]
+  },
+
+  "grilled salmon with asparagus": {
+    "prep": 5, "cook": 12,
+    "steps": [
+      "If using frozen salmon, thaw in cold water 20 min (still sealed). Pat dry.",
+      "Season salmon with salt, pepper, and a drizzle of olive oil.",
+      "Snap tough ends off asparagus. Toss with olive oil, salt, pepper.",
+      "Heat grill pan or outdoor grill to medium-high.",
+      "Place salmon skin-side up first — cook 4 min. Flip, cook 3–4 min more. Salmon is done when it flakes easily and center is opaque.",
+      "Grill or roast asparagus alongside: grill 3–4 min, turning once; or roast at 425°F for 12 min.",
+      "Finish with a squeeze of lemon. 📝 Cook 2 extra portions of salmon now — they become Wed lunch cold."
+    ]
+  },
+
+  "cafe java — avocado java": {
+    "prep": 0, "cook": 0,
+    "steps": [
+      "Head to Cafe Java. ☕",
+      "Order the Avocado Java: 2 eggs over medium, sliced tomatoes, avocado slice, oak-nut toast.",
+      "Ask them to hold the feta if it shows up on the plate.",
+      "Enjoy — this one's out of the kitchen."
+    ]
+  },
+
+  "tuna salad lettuce wraps with avocado & cherry tomato": {
+    "prep": 10, "cook": 0,
+    "steps": [
+      "Drain 2 cans (5 oz each) of tuna. Break up with a fork in a bowl.",
+      "Add 1 tbsp olive-oil mayo (check label — no sugar). Mix until combined.",
+      "Dice ½ avocado into chunks. Halve 8 cherry tomatoes. Fold in gently.",
+      "Season with salt, pepper, and a squeeze of lemon.",
+      "Separate 4 large butter or romaine leaves per person. Spoon tuna mix into each.",
+      "Eat like a taco. No bread needed."
+    ]
+  },
+
+  "chicken thigh stir-fry with broccoli & bell peppers": {
+    "prep": 10, "cook": 15,
+    "steps": [
+      "Slice 6 oz raw boneless thigh into 1-inch strips. Season with salt and pepper.",
+      "Cut broccoli into small florets (8 oz per person). Slice 1 bell pepper into strips.",
+      "Heat 1 tbsp olive oil in a wok or large skillet over high heat until shimmering.",
+      "Add chicken — spread in single layer, don't touch for 2 min to get color. Stir and cook 3 more min until cooked through. Remove.",
+      "Add broccoli and bell pepper to the same pan. Stir-fry 3–4 min until crisp-tender.",
+      "Return chicken to pan. Add 2 tbsp coconut aminos (replaces soy sauce — no sugar). Toss everything 1 min.",
+      "Taste, adjust with salt. 📝 Cook double batch of chicken now for Thu lunch leftover."
+    ]
+  },
+
+  "greek yogurt with chia seeds & berries": {
+    "prep": 3, "cook": 0,
+    "steps": [
+      "Scoop 1 cup plain whole-milk Greek yogurt per person into a bowl.",
+      "Add 1 tbsp chia seeds — stir in so they hydrate as you eat.",
+      "Top with ½ cup mixed berries (fresh or thawed frozen).",
+      "Optional: a dusting of cinnamon. No honey, no granola — you don't need it."
+    ]
+  },
+
+  "salmon salad leftover (from mon dinner)": {
+    "prep": 5, "cook": 0,
+    "steps": [
+      "Pull Monday's extra salmon from the fridge.",
+      "Place over 2 cups mixed greens per person.",
+      "Drizzle with 1 tbsp olive oil and a squeeze of lemon. Salt and pepper.",
+      "Cold salmon on salad is actually great — don't reheat it, it dries out.",
+      "Optional: sliced cucumber, a few capers, or cherry tomatoes if you have them."
+    ]
+  },
+
+  "baked cod with roasted brussels sprouts": {
+    "prep": 8, "cook": 25,
+    "steps": [
+      "Preheat oven to 425°F.",
+      "Halve Brussels sprouts. Toss with 1 tbsp olive oil, salt, pepper. Spread cut-side down on a sheet pan.",
+      "Roast 20–25 min, flipping once halfway. They should be crispy-edged and dark golden.",
+      "Meanwhile: pat cod dry. Season with salt, pepper, garlic powder, and a squeeze of lemon.",
+      "In the last 10 min of the Brussels cooking, push them aside and add the cod to the same pan (or use a second pan).",
+      "Bake cod 10–12 min until it flakes easily with a fork.",
+      "Plate sprouts first, cod on top. Finish with butter or more lemon."
+    ]
+  },
+
+  "baked eggs with tomatoes & herbs (shakshuka-style, no bread)": {
+    "prep": 8, "cook": 15,
+    "steps": [
+      "Dice 1 cup tomatoes per person (canned works great — drain slightly).",
+      "Heat 1 tbsp olive oil in an oven-safe skillet over medium. Add ½ diced onion and 1 clove garlic, sauté 3 min.",
+      "Add tomatoes, salt, cumin (½ tsp), smoked paprika (½ tsp). Simmer 5 min, stirring occasionally.",
+      "Preheat broiler (or set oven to 400°F).",
+      "Make wells in the tomato sauce with a spoon. Crack 3 eggs per person into the wells.",
+      "Cover pan and cook on stovetop 4–5 min until whites are set but yolks are still runny. Or transfer to oven 5 min.",
+      "Serve straight from the pan. Top with fresh cilantro or parsley if you have it."
+    ]
+  },
+
+  "chicken thigh with roasted sweet potatoes": {
+    "prep": 10, "cook": 35,
+    "steps": [
+      "Preheat oven to 400°F.",
+      "Cube sweet potato into 1-inch pieces (6 oz per person). Toss with olive oil, salt, pepper, and cinnamon (optional).",
+      "Spread on a sheet pan. Roast 30–35 min, flipping once, until tender and caramelized.",
+      "Season chicken thighs with salt, pepper, garlic powder, and smoked paprika.",
+      "When sweet potatoes have 20 min left, add the thighs to the sheet pan (or a second one).",
+      "Bake thighs 20–22 min until 165°F internal. Rest 3 min.",
+      "📝 This is a good batch-cook day — make double thighs and freeze half for next week."
+    ]
+  },
+
+  "beef steak with sautéed mushrooms": {
+    "prep": 5, "cook": 12,
+    "steps": [
+      "Pull steak (8 oz sirloin or ribeye per person) from fridge 30 min before cooking. Season generously with salt and pepper both sides.",
+      "Heat cast-iron skillet over high heat until it barely smokes. Add 1 tsp oil with a high smoke point (avocado oil is great).",
+      "Sear steak 3–4 min per side for medium-rare (130°F). Adjust to taste. Don't move it while it sears.",
+      "Remove steak, tent with foil, and rest 5 min. This is non-negotiable — rest it.",
+      "In the same pan, add 1 tbsp butter. Sauté 6 oz sliced cremini mushrooms over medium-high 4–5 min until golden. Season with salt, thyme, and a splash of garlic.",
+      "Slice steak against the grain. Plate with mushrooms on top.",
+      "📝 Cook 1 extra steak now — slice cold for Friday's leftover lunch salad."
+    ]
+  },
+
+  "green smoothie — almond milk, spinach, flax, ½ banana": {
+    "prep": 5, "cook": 0,
+    "steps": [
+      "Add to blender: 1 cup unsweetened almond milk, 2 cups fresh spinach, 1 tbsp ground flax seeds, ½ frozen banana per person.",
+      "Optional add-ins: 1 tbsp almond butter (adds protein/fat), a few ice cubes.",
+      "Blend on high 45 seconds until completely smooth.",
+      "Taste — should be faintly sweet from the banana with no bitterness. If too thick, add more almond milk.",
+      "Pour immediately and drink. Flax oxidizes fast once blended.",
+      "⚠️ The ½ banana keeps natural sugar low. If you want to go stricter, swap banana for ½ cup frozen mango (lower sugar than ripe banana)."
+    ]
+  },
+
+  "steak salad leftover (from thu dinner)": {
+    "prep": 5, "cook": 3,
+    "steps": [
+      "Slice Thursday's leftover steak thin against the grain.",
+      "Optional: warm briefly in a dry skillet 2 min, or serve cold — cold steak on salad is great.",
+      "Toss 3 cups mixed greens with 1 tbsp olive oil, squeeze of lemon, salt, and pepper.",
+      "Layer steak slices on top. Add any leftover mushrooms if you have them.",
+      "Optional: sliced red onion, cherry tomatoes, or a few capers."
+    ]
+  },
+
+  "cauliflower rice with chicken thigh & veggies": {
+    "prep": 10, "cook": 20,
+    "steps": [
+      "Season 6 oz boneless thigh per person with salt, pepper, garlic powder.",
+      "Cook thighs in a skillet over medium-high: 6–7 min per side until 165°F. Rest and slice.",
+      "In the same skillet, add 1 tsp oil. Sauté ½ diced bell pepper 2–3 min.",
+      "Add 1½ cups riced cauliflower (fresh or thawed frozen). Stir-fry 4–5 min until lightly golden. Season with salt, pepper, and a dash of cumin or turmeric.",
+      "Add 2 tbsp coconut aminos, toss everything together.",
+      "Plate cauliflower rice, top with sliced chicken.",
+      "📝 Freeze 2 portions for week 3 — great quick reheat meal."
+    ]
+  },
+
+  "steel-cut oats with walnuts & berries": {
+    "prep": 2, "cook": 25,
+    "steps": [
+      "Bring 2 cups water + ½ cup steel-cut oats per person to a boil. Reduce to low simmer.",
+      "Cook 20–25 min, stirring occasionally, until thick and creamy.",
+      "⚡ Shortcut: make a big batch Sunday, refrigerate, reheat portions all week with a splash of water.",
+      "Top with 2 tbsp walnut halves per person and ½ cup berries.",
+      "Add cinnamon to taste. No sugar, no honey — the berries and cinnamon carry it.",
+      "Optional: splash of oat milk for a creamier texture."
+    ]
+  },
+
+  "shrimp & quinoa salad": {
+    "prep": 10, "cook": 20,
+    "steps": [
+      "Rinse ½ cup dry quinoa per person. Combine 1:2 with water, bring to boil, simmer 15 min covered. Fluff with fork. Cool slightly.",
+      "Thaw shrimp if frozen (cold water, 10 min). Pat dry. Season with salt, pepper, paprika.",
+      "Cook shrimp in a hot skillet with olive oil: 1–2 min per side until pink and curled. Don't overcook.",
+      "In a large bowl: quinoa, 2 cups greens, shrimp.",
+      "Dress with 1 tbsp olive oil + juice of ½ lemon + salt + pepper. Toss.",
+      "Optional: diced cucumber, cherry tomatoes, fresh herbs."
+    ]
+  },
+
+  "grilled shrimp with zucchini noodles": {
+    "prep": 10, "cook": 8,
+    "steps": [
+      "Spiralize 1 large zucchini per person into noodles (or buy pre-spiralized). Pat dry with paper towels — critical or they steam instead of sauté.",
+      "Toss shrimp (6 oz per person) with olive oil, garlic powder, salt, pepper, smoked paprika.",
+      "Grill or sauté shrimp: 1–2 min per side in a hot pan. Remove immediately when pink.",
+      "In the same hot pan, add 1 tsp oil. Sauté zucchini noodles 2–3 min — just enough to soften slightly. Season with salt.",
+      "Plate zoodles, top with shrimp. Finish with lemon juice and fresh herbs (basil or parsley).",
+      "Serve immediately — zucchini releases water fast."
+    ]
+  },
+
+  "turkey lettuce wraps with avocado": {
+    "prep": 8, "cook": 10,
+    "steps": [
+      "Break 5 oz ground turkey thigh per person into a hot skillet with 1 tsp olive oil.",
+      "Cook over medium-high, breaking apart, until no pink remains — about 8–10 min.",
+      "Season with salt, pepper, garlic powder, cumin, and a splash of coconut aminos.",
+      "Wash and separate 4 large butter lettuce leaves per person.",
+      "Spoon turkey into lettuce cups. Top with sliced ½ avocado, a few cherry tomatoes.",
+      "Squeeze lime over everything. Optional: diced jalapeño for heat.",
+      "Eat immediately — the lettuce wilts fast once filled."
+    ]
+  },
+
+  "chicken thigh with mashed cauliflower": {
+    "prep": 10, "cook": 25,
+    "steps": [
+      "Cut 1 head cauliflower into florets per 2 servings. Boil in salted water 12–15 min until fork-tender. Drain thoroughly — squeeze out as much water as possible.",
+      "Transfer to blender or food processor. Add 1 tbsp butter, 1 clove roasted or minced garlic, salt, pepper. Blend until smooth.",
+      "Meanwhile season 6 oz thigh with salt, pepper, garlic powder. Sear in hot skillet: 6–7 min per side. Rest.",
+      "Plate mashed cauli, slice and layer chicken on top.",
+      "Optional: drizzle with olive oil and fresh chives."
+    ]
+  },
+
+  "omelette with cheddar & bell peppers": {
+    "prep": 5, "cook": 8,
+    "steps": [
+      "Dice ½ bell pepper per person. Sauté in 1 tsp butter over medium until soft, 3 min. Set aside.",
+      "Whisk 3 eggs per person with a pinch of salt until uniform.",
+      "Melt 1 tsp butter in a non-stick skillet over medium-low. Pour in eggs.",
+      "Let eggs set on the bottom 30 seconds. Gently push cooked edges toward center, tilting pan so uncooked egg flows to edges.",
+      "When eggs are mostly set (still slightly glossy), add 1 oz shredded cheddar and the peppers to one half.",
+      "Fold omelette in half. Slide onto plate. Eat immediately.",
+      "2-serving tip: make one omelette at a time — don't try to double it, it gets rubbery."
+    ]
+  },
+
+  "grilled zucchini & chicken thigh skewers": {
+    "prep": 15, "cook": 14,
+    "steps": [
+      "Cut 6 oz boneless thigh per person into 1.5-inch chunks. Slice 1 zucchini into thick rounds.",
+      "Marinate 15 min in: 2 tbsp olive oil + 2 cloves garlic (minced) + juice of 1 lemon + salt + pepper + dried oregano.",
+      "Thread chicken and zucchini alternately onto skewers (soak wooden ones 10 min first).",
+      "Grill over medium-high heat: 6–7 min per side until chicken is 165°F and zucchini has char marks.",
+      "Optional: grill extra plain thighs alongside for Thursday's leftover lunch."
+    ]
+  },
+
+  "baked turkey thigh with roasted carrots": {
+    "prep": 8, "cook": 45,
+    "steps": [
+      "Preheat oven to 400°F.",
+      "Season 8 oz turkey thigh per person with salt, pepper, garlic powder, smoked paprika, and a drizzle of olive oil.",
+      "Peel and cut carrots into 2-inch sticks (6 oz per person). Toss with olive oil, salt, honey-free maple alternative or just keep plain.",
+      "Place turkey thighs skin-side up in a roasting pan. Surround with carrots.",
+      "Roast 40–45 min until turkey skin is golden and internal temp hits 165°F.",
+      "Rest 5 min before cutting. 📝 Cook 1 extra thigh — it becomes Thursday's leftover lunch."
+    ]
+  },
+
+  "poached eggs on whole-grain toast": {
+    "prep": 3, "cook": 8,
+    "steps": [
+      "Toast 1 slice whole-grain bread per person. Check label — must say 0g added sugar.",
+      "Fill a saucepan with 3 inches of water. Add 1 tsp white vinegar. Bring to a gentle simmer (small bubbles, not rolling boil).",
+      "Crack 1 egg into a small cup. Stir water to create a gentle whirlpool. Slide egg in from the cup.",
+      "Cook 3 min for runny yolk, 4 min for firmer. Remove with slotted spoon, drain on paper towel.",
+      "Repeat for second egg. Serve on toast.",
+      "Season with salt, pepper, and a pinch of chili flakes or everything bagel seasoning."
+    ]
+  },
+
+  "garlic shrimp with sautéed spinach": {
+    "prep": 5, "cook": 8,
+    "steps": [
+      "Thaw and pat dry 6 oz shrimp per person. Season with salt, pepper, smoked paprika.",
+      "Smash and mince 3–4 cloves garlic.",
+      "Heat 1 tbsp olive oil in skillet over medium-high. Add garlic — sauté 30 seconds until fragrant (don't burn it).",
+      "Add shrimp in single layer. Cook 1–2 min per side until pink and just curled. Remove immediately.",
+      "In the same pan, add 4 cups fresh spinach per person. Toss with tongs — wilts in 1–2 min.",
+      "Season spinach with salt, pepper, squeeze of lemon.",
+      "Plate spinach, shrimp on top. Finish with extra garlic oil from the pan."
+    ]
+  },
+
+  "green smoothie with almond butter": {
+    "prep": 5, "cook": 0,
+    "steps": [
+      "Add to blender: 1 cup unsweetened almond milk, 2 cups baby spinach, 1 tbsp natural almond butter (no sugar added), ½ frozen banana per person.",
+      "Optional: 1 tbsp chia seeds for thickness, a few ice cubes.",
+      "Blend high 45 seconds until silky smooth.",
+      "Taste — adjust with a splash more almond milk if too thick.",
+      "Pour and drink right away. Don't let it sit — spinach oxidizes."
+    ]
+  },
+
+  "greek-style salad with chicken thigh (no feta, no olives)": {
+    "prep": 10, "cook": 14,
+    "steps": [
+      "Season and cook 6 oz boneless thigh as usual (pan-sear 6–7 min per side, rest, slice).",
+      "Build salad: 3 cups romaine or mixed greens, ½ cup sliced cucumber, ½ cup halved cherry tomatoes, thin slices of red onion.",
+      "Make dressing: 2 tbsp olive oil + juice of 1 lemon + ½ tsp dried oregano + salt + pepper. Whisk.",
+      "Toss greens and veg with dressing.",
+      "Top with sliced chicken. No feta, no olives.",
+      "Optional: a few pepperoncini for a briny hit."
+    ]
+  },
+
+  "pork chops with grilled vegetables": {
+    "prep": 8, "cook": 16,
+    "steps": [
+      "Pat 8 oz bone-in pork chop per person dry. Season generously: salt, pepper, garlic powder, smoked paprika.",
+      "Let sit at room temp 20 min for more even cooking.",
+      "Heat cast-iron or heavy skillet over medium-high with 1 tsp oil.",
+      "Sear chops 4–5 min per side until golden brown and internal temp hits 145°F. Rest 3 min.",
+      "Meanwhile toss 1½ cups mixed veg (zucchini, bell pepper, onion) with olive oil and salt. Grill or roast at 425°F for 15 min.",
+      "Plate chops with veg. Optional: spoon pan juices over the top."
+    ]
+  },
+
+  "almond-flour pancakes with blueberries": {
+    "prep": 8, "cook": 12,
+    "steps": [
+      "Batter (for 2): ½ cup almond flour + 2 eggs + 2 tbsp almond milk + ½ tsp baking powder + pinch of salt + ½ tsp cinnamon. Whisk until smooth.",
+      "Heat non-stick skillet over medium-low. Add ½ tsp coconut oil or butter.",
+      "Pour 2-inch rounds of batter. Cook 2–3 min until bubbles form and edges look set.",
+      "Flip carefully — almond flour pancakes are more fragile than regular. Cook 1–2 min more.",
+      "Top with ½ cup fresh blueberries per person and a pat of butter.",
+      "No syrup — cinnamon + butter + blueberries is enough. If you want sweetness, a drizzle of unsweetened almond butter works."
+    ]
+  },
+
+  "beef & broccoli stir-fry": {
+    "prep": 10, "cook": 12,
+    "steps": [
+      "Slice 6 oz flank or sirloin per person thin against the grain. (Partially freeze 20 min for easier slicing.)",
+      "Marinate 10 min: 1 tbsp coconut aminos + 1 tsp sesame oil (optional) + ½ tsp garlic powder.",
+      "Cut 8 oz broccoli into florets. Blanch 2 min in boiling water, drain. Or microwave 2 min.",
+      "Heat wok or skillet over HIGH heat. Add 1 tbsp oil. Once shimmering, add beef in single layer. Sear 1 min, don't stir, then toss 2 more min until cooked through. Remove.",
+      "Add broccoli to same pan, stir-fry 2 min.",
+      "Return beef. Add another 1 tbsp coconut aminos + minced garlic + ½ tsp grated ginger. Toss everything 1 min.",
+      "Serve immediately — it loses texture fast."
+    ]
+  },
+
+  "roasted chicken thighs with rosemary & garlic": {
+    "prep": 5, "cook": 35,
+    "steps": [
+      "Preheat oven to 425°F.",
+      "Pat 8 oz bone-in thigh per person dry. Loosen skin with fingers and rub garlic paste (2 cloves minced + olive oil) directly on the meat.",
+      "Season all over with salt, pepper, and crushed dried rosemary.",
+      "Place skin-side UP in a baking dish or sheet pan. Don't crowd them.",
+      "Roast 30–35 min until skin is crispy and golden and internal temp hits 165–175°F (thighs are better at 175).",
+      "Rest 5 min. 📝 Cook 2 extra thighs — refrigerate for Wednesday's leftover lunch."
+    ]
+  },
+
+  "grilled turkey thigh with sautéed spinach": {
+    "prep": 8, "cook": 14,
+    "steps": [
+      "Season 6 oz boneless turkey thigh per person with salt, pepper, garlic powder, and smoked paprika.",
+      "Grill or pan-sear over medium-high: 6–7 min per side until 165°F. Rest 3 min, slice.",
+      "In a skillet, heat 1 tbsp olive oil over medium-high. Add 4 cups spinach per person.",
+      "Toss 1–2 min until just wilted. Season with salt, garlic, and lemon.",
+      "Plate spinach, fan sliced turkey on top."
+    ]
+  },
+
+  "baked tilapia with steamed broccoli": {
+    "prep": 5, "cook": 12,
+    "steps": [
+      "Preheat oven to 400°F.",
+      "Pat tilapia dry (6 oz per person). Place on a parchment-lined sheet pan.",
+      "Drizzle with olive oil. Season: salt, pepper, garlic powder, lemon zest, dried dill.",
+      "Bake 10–12 min until fish flakes easily and is opaque all the way through.",
+      "Steam broccoli: florets in 1 inch of water, covered, 4–5 min until bright green and tender-crisp. Drain.",
+      "Season broccoli with salt and a squeeze of lemon. Plate with tilapia.",
+      "Finish fish with a slice of butter melted on top."
+    ]
+  },
+
+  "egg muffins with spinach": {
+    "prep": 10, "cook": 22,
+    "steps": [
+      "Preheat oven to 350°F. Grease a 12-cup muffin tin with olive oil or butter.",
+      "Whisk 6 large eggs with salt, pepper, and ¼ cup milk (or skip milk for denser muffins).",
+      "Stir in 2 cups chopped fresh spinach, ¼ cup diced red bell pepper, optional 2 tbsp shredded cheese.",
+      "Pour evenly into muffin cups — about ¾ full.",
+      "Bake 18–22 min until centers are set and tops are lightly golden.",
+      "Cool 3 min, run a knife around edges to release.",
+      "📝 This is a batch recipe. Makes 12 muffins (6 per person × 2). Refrigerate up to 5 days or freeze. Reheat 60 seconds in microwave."
+    ]
+  },
+
+  "roasted thigh leftover (from mon)": {
+    "prep": 3, "cook": 5,
+    "steps": [
+      "Pull Monday's extra roasted chicken thighs from fridge.",
+      "Reheat in oven at 375°F for 10 min (best — keeps skin crispy), or microwave 90 seconds (quick).",
+      "Serve over 2 cups mixed greens with olive oil and lemon dressing.",
+      "The fat from the thigh skin acts as your dressing — don't overdo the oil."
+    ]
+  },
+
+  "turkey meatballs with zucchini noodles": {
+    "prep": 15, "cook": 20,
+    "steps": [
+      "Mix per 2 servings: 10 oz ground turkey thigh + 1 egg + 2 tbsp almond flour + 1 tsp garlic powder + 1 tsp Italian seasoning + salt + pepper.",
+      "Roll into 1.5-inch balls (about 12 per batch). Don't overwork the meat.",
+      "Heat 1 tbsp olive oil in oven-safe skillet. Brown meatballs 2–3 min on each side over medium-high.",
+      "Pour ½ jar Rao's marinara over meatballs. Transfer to 375°F oven, bake 12 min to cook through.",
+      "Meanwhile, spiralize or prep 1 large zucchini per person. Sauté in olive oil 2–3 min just to soften — no more.",
+      "Plate zoodles, spoon meatballs and sauce on top.",
+      "Check Rao's label — it's one of the few jarred marinaras with no added sugar."
+    ]
+  },
+
+  "greek yogurt with flax & pumpkin seeds": {
+    "prep": 3, "cook": 0,
+    "steps": [
+      "Scoop 1 cup plain whole-milk Greek yogurt per person.",
+      "Stir in 1 tbsp ground flax seeds (pre-ground absorbs better than whole).",
+      "Top with 1 tbsp pumpkin seeds (pepitas).",
+      "Optional: a pinch of cinnamon, or a few berries if you have them.",
+      "This is a high-protein, high-fat breakfast — keeps you full for hours."
+    ]
+  },
+
+  "cabbage slaw with grilled shrimp": {
+    "prep": 12, "cook": 5,
+    "steps": [
+      "Shred 2 cups green cabbage per person (or buy pre-shredded).",
+      "Dressing: 2 tbsp olive oil + 1 tbsp apple cider vinegar + ½ tsp cumin + salt + pepper + optional pinch of chili flakes. Toss with cabbage. Let sit 10 min to soften.",
+      "Season 6 oz shrimp with salt, pepper, garlic powder, and smoked paprika.",
+      "Cook shrimp in a hot skillet with olive oil: 1–2 min per side until pink and curled.",
+      "Plate slaw, top with shrimp. Finish with lime juice.",
+      "Optional: sliced jalapeño, fresh cilantro, or diced avocado."
+    ]
+  },
+
+  "grilled steak with roasted asparagus": {
+    "prep": 5, "cook": 12,
+    "steps": [
+      "Pull 8 oz sirloin from fridge 30 min before. Season with salt and pepper both sides.",
+      "Snap tough ends off asparagus (8 oz per person). Toss with olive oil, salt, pepper.",
+      "Heat grill or cast-iron over high. Sear steak 3–4 min per side for medium-rare. Rest 5 min.",
+      "Roast asparagus at 425°F for 10–12 min (or grill 3–4 min, turning once).",
+      "Slice steak against the grain. Plate with asparagus.",
+      "Finish with a squeeze of lemon over asparagus and a pat of butter on the steak."
+    ]
+  },
+
+  "boiled eggs with avocado & salsa": {
+    "prep": 3, "cook": 11,
+    "steps": [
+      "Bring water to a boil. Gently lower 3 eggs per person in on a spoon.",
+      "Boil exactly 11 min for a firm-set yolk with no grey ring. Immediately transfer to ice water for 5 min.",
+      "Peel and halve eggs.",
+      "Slice ½ avocado per person. Fan on plate alongside eggs.",
+      "Spoon 2 tbsp salsa over everything. Check salsa label — many brands sneak in added sugar.",
+      "Season with salt and pepper. Optional: everything bagel seasoning on the eggs."
+    ]
+  },
+
+  "salmon salad with arugula & lemon": {
+    "prep": 5, "cook": 0,
+    "steps": [
+      "Use salmon cooked earlier in the week (or thaw a portion from freezer overnight).",
+      "Flake or slice salmon over 3 cups arugula per person.",
+      "Dressing: 1 tbsp olive oil + juice of ½ lemon + salt + cracked pepper. Toss.",
+      "The peppery arugula + lemon + salmon fat is a perfect combo — don't overthink it.",
+      "Optional: sliced cucumber, capers, or shaved red onion."
+    ]
+  },
+
+  "chicken thigh with avocado salsa": {
+    "prep": 8, "cook": 14,
+    "steps": [
+      "Make avocado salsa: dice ½ avocado + ¼ cup tomato + 1 tbsp red onion + juice of ½ lime + salt + cilantro. Gently mix.",
+      "Season 6 oz boneless thigh with salt, pepper, garlic powder, cumin.",
+      "Pan-sear thigh over medium-high: 6–7 min per side until 165°F internal. Rest 3 min, slice.",
+      "Plate sliced chicken. Spoon avocado salsa over the top.",
+      "Great with leftover cauliflower rice from earlier in the week."
+    ]
+  },
+
+  "chia pudding with almond milk & berries": {
+    "prep": 5, "cook": 0,
+    "steps": [
+      "📝 Make this Sunday night for Monday breakfast.",
+      "Combine per person: 3 tbsp chia seeds + 1 cup unsweetened almond milk + ½ tsp vanilla extract (no sugar) + pinch of cinnamon.",
+      "Stir well — break up any clumps.",
+      "Refrigerate overnight (minimum 4 hours). Stir once after 30 min to prevent clumping.",
+      "In the morning: top with ½ cup fresh or thawed berries.",
+      "Consistency should be thick like pudding. If too thick, stir in a splash more almond milk."
+    ]
+  },
+
+  "lentil salad with roasted vegetables": {
+    "prep": 10, "cook": 35,
+    "steps": [
+      "Rinse ½ cup dry lentils per person. Cover with 2x water + pinch of salt. Simmer 20–25 min until tender but not mushy. Drain, cool.",
+      "Chop 1½ cups mixed veg (zucchini, bell pepper, red onion, cherry tomatoes) per person. Toss with olive oil, salt, pepper.",
+      "Roast veg at 425°F for 20–25 min until caramelized.",
+      "Combine lentils + roasted veg in a bowl.",
+      "Dressing: 2 tbsp olive oil + 1 tbsp red wine vinegar + 1 tsp Dijon mustard (check label) + salt + pepper.",
+      "Toss and serve warm or at room temp."
+    ]
+  },
+
+  "eggplant lasagna with ricotta": {
+    "prep": 20, "cook": 35,
+    "steps": [
+      "Preheat oven to 375°F.",
+      "Slice 1 large eggplant per 2 servings lengthwise into ¼-inch planks. Lay on paper towels, sprinkle with salt, let sweat 10 min. Pat dry.",
+      "Brush eggplant slices with olive oil. Roast at 375°F for 15 min until soft and flexible.",
+      "Mix ricotta filling: 1 cup whole-milk ricotta + 1 egg + salt + pepper + Italian seasoning.",
+      "Layer in a baking dish: pour ¼ cup Rao's marinara on bottom → eggplant planks → ricotta mix → marinara. Repeat 2–3 times. Top with marinara.",
+      "Bake 25–30 min until bubbling and top is set.",
+      "Rest 10 min before cutting — it firms up as it cools.",
+      "📝 Great batch meal. Make the full dish and refrigerate — reheats perfectly."
+    ]
+  },
+
+  "turkey & egg breakfast wrap": {
+    "prep": 5, "cook": 8,
+    "steps": [
+      "Scramble 3 eggs per person in butter over medium-low. Remove when just set.",
+      "Warm a low-carb tortilla (check label: 0g added sugar) in a dry skillet 30 seconds per side.",
+      "Layer: eggs + 2 oz sliced sugar-free deli turkey + optional hot sauce.",
+      "Wrap tightly, folding sides in first.",
+      "Cut diagonally and eat immediately. Good to-go option if you're running out."
+    ]
+  },
+
+  "salmon leftover salad (from tue)": {
+    "prep": 5, "cook": 0,
+    "steps": [
+      "Pull Tuesday's extra salmon from fridge.",
+      "Flake over 2–3 cups mixed greens per person.",
+      "Dress with 1 tbsp olive oil, juice of ½ lemon, salt, cracked pepper.",
+      "Cold salmon keeps up to 3 days refrigerated. Smell-test first."
+    ]
+  },
+
+  "grilled chicken thigh with stir-fried vegetables": {
+    "prep": 8, "cook": 15,
+    "steps": [
+      "Season 6 oz boneless thigh with salt, pepper, garlic, smoked paprika.",
+      "Grill or pan-sear 6–7 min per side. Rest 3 min, slice.",
+      "Chop 2 cups mixed veg (broccoli, bell pepper, snap peas, or whatever you have). Heat wok over high.",
+      "Stir-fry veg 3–4 min in 1 tbsp oil until crisp-tender.",
+      "Add 2 tbsp coconut aminos + minced garlic. Toss 1 min.",
+      "Plate veg, top with sliced chicken."
+    ]
+  },
+
+  "apple slices with almond butter & cinnamon": {
+    "prep": 3, "cook": 0,
+    "steps": [
+      "Core and slice 1 apple per person (Honeycrisp or Fuji are sweetest).",
+      "Spread or spoon 2 tbsp natural almond butter (no added oil or sugar) on the side.",
+      "Dust generously with cinnamon.",
+      "Eat apple slices dipped in almond butter.",
+      "This is a low-prep high-satiety breakfast. The fiber from the apple + fat from almond butter holds you 3+ hours."
+    ]
+  },
+
+  "roasted vegetables with quinoa": {
+    "prep": 10, "cook": 30,
+    "steps": [
+      "Rinse ½ cup dry quinoa per person. Toast in a dry pan 2 min until fragrant (optional but great). Cook 1:2 with water — boil, cover, simmer 15 min. Fluff.",
+      "Chop 1½ cups veg (zucchini, bell pepper, red onion, cherry tomatoes) per person. Toss with olive oil, salt, pepper, garlic powder.",
+      "Roast at 425°F for 20–25 min until edges are caramelized.",
+      "Combine quinoa + roasted veg. Dress with olive oil + lemon + salt.",
+      "Optional: fresh herbs (parsley, mint), or a spoonful of tahini."
+    ]
+  },
+
+  "zucchini noodles with pesto & chicken thigh": {
+    "prep": 10, "cook": 14,
+    "steps": [
+      "Cook 6 oz boneless thigh per person (pan-sear 6–7 min per side, rest, slice).",
+      "Spiralize 1 large zucchini per person. Pat very dry with paper towels.",
+      "Sauté zoodles in 1 tsp olive oil over medium-high, 2 min only. They should be al dente, not mush.",
+      "Remove from heat. Immediately toss with 2 tbsp pesto (check label: most jarred pesto is clean).",
+      "Plate zoodles, top with sliced chicken.",
+      "Finish with a squeeze of lemon and fresh basil if you have it."
+    ]
+  },
+
+  "fried eggs with spinach & tomato": {
+    "prep": 3, "cook": 8,
+    "steps": [
+      "Heat 1 tsp butter in a non-stick skillet over medium.",
+      "Add 2 cups spinach per person — sauté 1 min until wilted. Season with salt, garlic, lemon. Push to the side.",
+      "Crack 3 eggs into the pan. Cook sunny-side up 3–4 min for runny yolk, or flip for over-easy/medium.",
+      "Slice ½ cup tomato, fan alongside. Season tomatoes with salt and a drizzle of olive oil.",
+      "Plate spinach + tomato, eggs on top. Cracked pepper over everything."
+    ]
+  },
+
+  "chicken thigh caesar salad": {
+    "prep": 10, "cook": 14,
+    "steps": [
+      "Season and cook 6 oz boneless thigh (pan-sear 6–7 min per side, rest 3 min, slice).",
+      "Chop 3 cups romaine per person. Toss with 2 tbsp Caesar dressing (Primal Kitchen no-sugar).",
+      "Top with sliced chicken. No croutons.",
+      "Optional: shaved parmesan if not going strict. Cracked black pepper."
+    ]
+  },
+
+  "baked chicken thigh with cauliflower mash": {
+    "prep": 10, "cook": 30,
+    "steps": [
+      "Preheat oven to 400°F. Season 8 oz bone-in thigh per person with salt, pepper, smoked paprika, garlic powder.",
+      "Bake skin-side up 28–32 min until skin is crispy and 165–175°F internal.",
+      "Steam 1 head cauliflower (for 2 servings) 12–15 min until very soft. Drain and squeeze out as much moisture as possible.",
+      "Blend cauliflower with 1 tbsp butter + 1 clove garlic + salt + pepper until completely smooth.",
+      "Plate mash, rest chicken on top. Optional: drizzle pan drippings over everything."
+    ]
+  },
+
+  "buckwheat porridge with nuts & seeds": {
+    "prep": 3, "cook": 15,
+    "steps": [
+      "Rinse ½ cup raw buckwheat groats per person.",
+      "Toast in a dry pan 3 min until golden and fragrant. Optional but really improves flavor.",
+      "Add 1 cup water or almond milk. Bring to boil, reduce to simmer, cook 12–15 min until tender and creamy.",
+      "Top with 2 tbsp mixed nuts (walnuts, pecans) and 1 tbsp seeds (hemp, pumpkin, or chia).",
+      "Season with cinnamon. No sugar added."
+    ]
+  },
+
+  "grilled mushrooms with eggs & avocado": {
+    "prep": 5, "cook": 12,
+    "steps": [
+      "Slice 4 oz cremini mushrooms per person. Toss with olive oil, garlic, salt, pepper.",
+      "Grill or sauté mushrooms over medium-high 6–8 min until deep golden and reduced.",
+      "In the same pan, fry or scramble 3 eggs per person to your preference.",
+      "Slice ½ avocado. Plate mushrooms + eggs + avocado.",
+      "Finish with a squeeze of lemon and fresh herbs if available."
+    ]
+  },
+
+  "salmon leftover salad (from mon)": {
+    "prep": 5, "cook": 0,
+    "steps": [
+      "Flake Monday's extra salmon over 3 cups greens per person.",
+      "Drizzle with olive oil + lemon juice + salt + cracked pepper.",
+      "Optional add-ins: cucumber, red onion, capers."
+    ]
+  },
+
+  "🎉 pork chops with grilled vegetables — day 30 victory dinner": {
+    "prep": 8, "cook": 16,
+    "steps": [
+      "🎉 You made it. Day 30. This one counts.",
+      "Pat 8 oz bone-in pork chop per person dry. Season generously with salt, pepper, garlic powder, smoked paprika.",
+      "Let rest at room temp 20 min.",
+      "Heat cast-iron over medium-high with 1 tsp oil. Sear chops 4–5 min per side until 145°F internal. Rest 3 min.",
+      "Grill or roast 1½ cups mixed veg (zucchini, bell pepper, asparagus) with olive oil and salt at 425°F for 15 min.",
+      "Plate it up. Pour a sparkling water with lime. 🥂",
+      "You earned this."
+    ]
+  }
+}

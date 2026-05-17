@@ -1,0 +1,6 @@
+data/log.json
+data/secrets.json
+data/server.log
+data/server.err.log
+node_modules/
+.DS_Store

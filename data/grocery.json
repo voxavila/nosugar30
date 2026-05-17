@@ -1,0 +1,243 @@
+{
+  "notes": {
+    "servings": "All quantities sized for 2 people across 5 weekday meals (B/L/D). Tuesday breakfast is at Cafe Java — not in list.",
+    "stores": {
+      "heb": "Primary. Fresh produce, eggs, dairy, fresh fish, pantry. Order at heb.com → curbside or delivery.",
+      "costco": "Bulk frozen + warehouse staples. Frozen wild shrimp, salmon, chicken thighs, ground turkey, almond butter, oat milk multi-pack.",
+      "amazon_wf": "Whole Foods on Amazon Fresh — fill-ins, specialty items (coconut aminos, sugar-free marinara, chia, hemp).",
+      "pantry": "Already have / shelf-stable — buy when out, not weekly."
+    }
+  },
+  "weeks": {
+    "1": {
+      "title": "Week 1 grocery · shop Sat May 16 or Sun May 17",
+      "summary": "Standard week — salmon, cod, chicken thighs, beef steak. Heavy on greens.",
+      "lists": {
+        "heb": [
+          { "item": "Large eggs", "qty": "2 dozen", "for": "Breakfasts Mon/Thu/Fri + Tue at home backup", "kcal": null, "links": ["https://www.heb.com/category/shop/dairy/eggs/4144"] },
+          { "item": "Hass avocados", "qty": "6", "for": "Mon breakfast, Tue lunch, Wed leftover, snacks", "links": ["https://www.heb.com/product-search/avocado"] },
+          { "item": "Romaine hearts", "qty": "1 pack (3 ct)", "for": "Mon Caesar lunch x 2", "links": ["https://www.heb.com/product-search/romaine"] },
+          { "item": "Mixed salad greens", "qty": "10 oz tub", "for": "Wed lunch leftover bowls", "links": ["https://www.heb.com/product-search/spring%20mix"] },
+          { "item": "Spinach (baby)", "qty": "10 oz bag", "for": "Fri smoothie + general", "links": ["https://www.heb.com/product-search/baby%20spinach"] },
+          { "item": "Asparagus", "qty": "1.5 lbs", "for": "Mon dinner x 2 servings", "links": ["https://www.heb.com/product-search/asparagus"] },
+          { "item": "Broccoli crowns", "qty": "1.5 lbs", "for": "Tue dinner stir-fry", "links": ["https://www.heb.com/product-search/broccoli"] },
+          { "item": "Bell peppers (red/yellow)", "qty": "4", "for": "Tue stir-fry, Fri cauli rice", "links": [] },
+          { "item": "Brussels sprouts", "qty": "1.5 lbs", "for": "Wed dinner", "links": [] },
+          { "item": "Cremini mushrooms", "qty": "12 oz", "for": "Thu steak dinner", "links": [] },
+          { "item": "Cherry tomatoes", "qty": "1 pint", "for": "Tue lunch + Thu shakshuka", "links": [] },
+          { "item": "Diced tomatoes (canned, no sugar)", "qty": "1 × 14.5 oz", "for": "Thu shakshuka", "links": [] },
+          { "item": "Cauliflower (riced, fresh or frozen)", "qty": "2 lbs", "for": "Fri dinner", "links": [] },
+          { "item": "Sweet potato", "qty": "2 lbs", "for": "Thu lunch", "links": [] },
+          { "item": "Fresh cod fillets", "qty": "1 lb (2 × 6 oz)", "for": "Wed dinner", "links": ["https://www.heb.com/product-search/cod"] },
+          { "item": "Beef steak (ribeye or sirloin)", "qty": "1.5 lbs", "for": "Thu dinner + Fri leftover lunch", "links": [] },
+          { "item": "Plain whole-milk Greek yogurt", "qty": "32 oz tub", "for": "Wed breakfast", "links": [] },
+          { "item": "Mixed berries (strawberry/blueberry)", "qty": "2 × 6 oz", "for": "Wed yogurt + snacks", "links": [] },
+          { "item": "Lemon", "qty": "4", "for": "Dressings", "links": [] },
+          { "item": "Garlic head", "qty": "1", "for": "All week", "links": [] },
+          { "item": "Tuna in olive oil (canned)", "qty": "4 × 5 oz cans", "for": "Tue lunch", "links": [] },
+          { "item": "Olive-oil mayo (no sugar)", "qty": "1 jar", "for": "Tue tuna salad", "links": [] }
+        ],
+        "costco": [
+          { "item": "Frozen wild salmon fillets", "qty": "1 bag (~2 lbs / 6 portions)", "for": "Mon dinner + Wed lunch leftover, freezer rest", "kcal": null, "links": ["https://www.costco.com/CatalogSearch?keyword=wild+salmon"] },
+          { "item": "Boneless skinless chicken thighs", "qty": "1 family pack (~4 lbs)", "for": "Mon lunch + Tue dinner + Fri dinner — freeze rest", "links": ["https://www.costco.com/CatalogSearch?keyword=chicken+thighs"] },
+          { "item": "Raw almonds", "qty": "1 bag", "for": "Snacks all weeks", "links": ["https://www.costco.com/CatalogSearch?keyword=raw+almonds"] },
+          { "item": "Oat milk (Chobani or Planet Oat barista, no sugar)", "qty": "6-pack", "for": "Coffee daily", "links": ["https://www.costco.com/CatalogSearch?keyword=oat+milk"] }
+        ],
+        "amazon_wf": [
+          { "item": "Coconut aminos (Bragg or Coconut Secret)", "qty": "1 bottle", "for": "Stir-fry sauce — replaces sugary teriyaki/soy glaze", "links": ["https://www.amazon.com/s?k=coconut+aminos"] },
+          { "item": "Caesar dressing (Primal Kitchen, no sugar)", "qty": "1 bottle", "for": "Mon lunch", "links": ["https://www.amazon.com/s?k=primal+kitchen+caesar"] },
+          { "item": "Hibiscus tea (Tazo Passion or loose)", "qty": "1 box", "for": "Cold hibiscus tea", "links": ["https://www.amazon.com/s?k=hibiscus+tea"] },
+          { "item": "Green tea (loose or bags)", "qty": "1 box", "for": "Hot green tea", "links": ["https://www.amazon.com/s?k=green+tea"] },
+          { "item": "Ground cinnamon", "qty": "1 jar", "for": "Coffee + general", "links": [] }
+        ],
+        "pantry": [
+          "Olive oil",
+          "Salt + pepper",
+          "Chia seeds",
+          "Flax seeds"
+        ]
+      }
+    },
+    "2": {
+      "title": "Week 2 grocery · shop Sat May 23 or Sun May 24",
+      "summary": "Shrimp-heavy week; turkey thighs + pork chops on Fri.",
+      "lists": {
+        "heb": [
+          { "item": "Large eggs", "qty": "1.5 dozen", "for": "Wed + Thu breakfasts", "links": [] },
+          { "item": "Hass avocados", "qty": "4", "for": "Tue lunch + snacks", "links": [] },
+          { "item": "Butter lettuce", "qty": "2 heads", "for": "Tue lunch wraps", "links": [] },
+          { "item": "Romaine hearts", "qty": "1 pack (3 ct)", "for": "Fri Greek salad", "links": [] },
+          { "item": "Spinach (baby)", "qty": "16 oz", "for": "Thu dinner + Fri smoothie", "links": [] },
+          { "item": "Cucumber", "qty": "2", "for": "Fri Greek salad + snacks", "links": [] },
+          { "item": "Cherry tomatoes", "qty": "1 pint", "for": "Fri Greek salad", "links": [] },
+          { "item": "Red onion", "qty": "1", "for": "Fri Greek salad", "links": [] },
+          { "item": "Bell peppers", "qty": "4", "for": "Wed omelette + Mon stir-fry", "links": [] },
+          { "item": "Zucchini", "qty": "6", "for": "Mon zoodles + Wed skewers", "links": [] },
+          { "item": "Carrots", "qty": "2 lbs", "for": "Wed roasted carrots", "links": [] },
+          { "item": "Cauliflower", "qty": "2 heads (or 2 lbs riced)", "for": "Tue mashed cauli", "links": [] },
+          { "item": "Mixed berries", "qty": "2 × 6 oz", "for": "Mon oatmeal + snacks", "links": [] },
+          { "item": "Banana", "qty": "3", "for": "Fri smoothies", "links": [] },
+          { "item": "Sharp cheddar (block)", "qty": "8 oz", "for": "Wed omelette", "links": [] },
+          { "item": "Whole-grain bread (no added sugar)", "qty": "1 loaf", "for": "Thu poached eggs", "links": [] },
+          { "item": "Fresh turkey thighs (bone-in)", "qty": "2 lbs", "for": "Wed + Thu dinner/lunch", "links": [] },
+          { "item": "Ground turkey thigh (93% lean)", "qty": "1 lb", "for": "Tue lunch wraps", "links": [] },
+          { "item": "Bone-in pork chops", "qty": "1.5 lbs (2 chops)", "for": "Fri dinner", "links": [] },
+          { "item": "Steel-cut oats", "qty": "1 canister", "for": "Mon breakfast", "links": [] },
+          { "item": "Walnuts", "qty": "8 oz", "for": "Mon oatmeal + snacks", "links": [] },
+          { "item": "Quinoa", "qty": "1 lb", "for": "Mon shrimp & quinoa", "links": [] }
+        ],
+        "costco": [
+          { "item": "Frozen wild shrimp (26/30 count, peeled)", "qty": "2 lb bag", "for": "Mon + Thu dinners", "links": ["https://www.costco.com/CatalogSearch?keyword=wild+shrimp"] },
+          { "item": "Almond milk (unsweetened, vanilla optional)", "qty": "6-pack", "for": "Fri smoothie + chia pudding next week", "links": [] }
+        ],
+        "amazon_wf": [
+          { "item": "Almond butter (unsweetened)", "qty": "1 jar (16 oz)", "for": "Fri smoothie + week-4 snack", "links": ["https://www.amazon.com/s?k=almond+butter+unsweetened"] }
+        ],
+        "pantry": [
+          "Olive oil",
+          "Garlic",
+          "Dried oregano",
+          "Apple cider vinegar"
+        ]
+      }
+    },
+    "3": {
+      "title": "Week 3 grocery · shop Sat May 30 or Sun May 31",
+      "summary": "Bulk roasted thighs Mon, steak Thu, salmon Fri.",
+      "lists": {
+        "heb": [
+          { "item": "Large eggs", "qty": "2 dozen", "for": "Mon pancakes + Wed muffins + Fri", "links": [] },
+          { "item": "Avocados", "qty": "4", "for": "Fri breakfast + snacks", "links": [] },
+          { "item": "Salsa (no added sugar — read label)", "qty": "1 jar (16 oz)", "for": "Fri breakfast + dinner", "links": [] },
+          { "item": "Mixed greens", "qty": "10 oz", "for": "Wed leftover bowl", "links": [] },
+          { "item": "Arugula", "qty": "5 oz", "for": "Fri salmon salad", "links": [] },
+          { "item": "Spinach (baby)", "qty": "10 oz", "for": "Tue dinner", "links": [] },
+          { "item": "Broccoli crowns", "qty": "1.5 lbs", "for": "Mon stir-fry + Tue tilapia side", "links": [] },
+          { "item": "Cabbage (green)", "qty": "1 head", "for": "Thu slaw", "links": [] },
+          { "item": "Asparagus", "qty": "1.5 lbs", "for": "Thu steak", "links": [] },
+          { "item": "Zucchini", "qty": "3", "for": "Wed turkey meatballs", "links": [] },
+          { "item": "Cherry tomatoes", "qty": "1 pint", "for": "Fri", "links": [] },
+          { "item": "Blueberries", "qty": "12 oz", "for": "Mon pancakes", "links": [] },
+          { "item": "Lemon", "qty": "4", "for": "Dressings", "links": [] },
+          { "item": "Bone-in chicken thighs", "qty": "3 lbs (~8 thighs)", "for": "Mon dinner + Wed leftover", "links": [] },
+          { "item": "Fresh turkey thighs (boneless)", "qty": "1 lb", "for": "Tue lunch", "links": [] },
+          { "item": "Ground turkey thigh", "qty": "1 lb", "for": "Wed meatballs", "links": [] },
+          { "item": "Tilapia fillets", "qty": "1 lb", "for": "Tue dinner", "links": [] },
+          { "item": "Beef sirloin steak", "qty": "1.5 lbs", "for": "Thu dinner", "links": [] },
+          { "item": "Plain Greek yogurt", "qty": "32 oz", "for": "Thu breakfast", "links": [] },
+          { "item": "Almond flour", "qty": "1 bag (16 oz)", "for": "Mon pancakes", "links": [] },
+          { "item": "Pumpkin seeds (pepitas)", "qty": "1 small bag", "for": "Thu breakfast", "links": [] }
+        ],
+        "costco": [
+          { "item": "Frozen salmon fillets", "qty": "Use Week 1 leftover or 1 bag", "for": "Fri lunch", "links": [] }
+        ],
+        "amazon_wf": [
+          { "item": "Rao's Marinara (sugar-free)", "qty": "1 jar", "for": "Wed meatballs", "links": ["https://www.amazon.com/s?k=rao%27s+marinara"] }
+        ],
+        "pantry": ["Rosemary (fresh or dried)", "Garlic", "Apple cider vinegar"]
+      }
+    },
+    "4": {
+      "title": "Week 4 grocery · shop Sat Jun 6 or Sun Jun 7",
+      "summary": "Lentil + eggplant Monday (light), salmon Tue, chicken Wed/Thu/Fri.",
+      "lists": {
+        "heb": [
+          { "item": "Large eggs", "qty": "1.5 dozen", "for": "Wed wraps + Fri", "links": [] },
+          { "item": "Avocados", "qty": "4", "for": "Tue lunch + snacks", "links": [] },
+          { "item": "Lentils (dry, green or brown)", "qty": "1 lb", "for": "Mon lunch", "links": [] },
+          { "item": "Large eggplant", "qty": "2", "for": "Mon lasagna", "links": [] },
+          { "item": "Ricotta (whole milk)", "qty": "15 oz", "for": "Mon lasagna", "links": [] },
+          { "item": "Spinach (baby)", "qty": "10 oz", "for": "Fri breakfast", "links": [] },
+          { "item": "Mixed greens", "qty": "10 oz", "for": "Wed salmon leftover", "links": [] },
+          { "item": "Romaine hearts", "qty": "1 pack", "for": "Fri Caesar", "links": [] },
+          { "item": "Sweet potato", "qty": "1.5 lbs", "for": "Tue dinner", "links": [] },
+          { "item": "Mixed roasting veg (broccoli, carrot, onion, zucchini)", "qty": "3 lbs total", "for": "Mon, Thu, Wed dinners", "links": [] },
+          { "item": "Tomatoes (Roma)", "qty": "6", "for": "Fri breakfast + Mon lasagna", "links": [] },
+          { "item": "Apples (Honeycrisp or Fuji)", "qty": "4", "for": "Thu breakfast + snacks", "links": [] },
+          { "item": "Berries", "qty": "12 oz", "for": "Mon chia pudding", "links": [] },
+          { "item": "Banana", "qty": "2", "for": "Mon chia / snacks", "links": [] },
+          { "item": "Fresh salmon", "qty": "1 lb (2 × 6 oz)", "for": "Tue dinner + Wed lunch", "links": [] },
+          { "item": "Bone-in chicken thighs", "qty": "2 lbs", "for": "Tue lunch + Fri Caesar", "links": [] },
+          { "item": "Boneless chicken thighs", "qty": "1.5 lbs", "for": "Wed + Thu dinners", "links": [] },
+          { "item": "Sliced deli turkey (no sugar)", "qty": "8 oz", "for": "Wed wrap", "links": [] },
+          { "item": "Low-carb tortillas (no added sugar)", "qty": "1 pack", "for": "Wed wrap", "links": [] },
+          { "item": "Pesto (Costco or HEB jar — check sugar)", "qty": "1 jar", "for": "Thu dinner", "links": [] }
+        ],
+        "costco": [],
+        "amazon_wf": [
+          { "item": "Chia seeds", "qty": "1 bag", "for": "Mon chia pudding", "links": ["https://www.amazon.com/s?k=chia+seeds"] }
+        ],
+        "pantry": ["Olive oil", "Garlic", "Italian seasoning"]
+      }
+    },
+    "5": {
+      "title": "Week 5 grocery · shop Sat Jun 13 or Sun Jun 14",
+      "summary": "Repeats Week 1 vibe — salmon, cod, chicken, steak. Restock proteins.",
+      "lists": {
+        "heb": [
+          { "item": "Large eggs", "qty": "2 dozen", "for": "Multiple days", "links": [] },
+          { "item": "Avocados", "qty": "6", "for": "Mon lunch + Wed breakfast + snacks", "links": [] },
+          { "item": "Mixed greens / spinach", "qty": "16 oz", "for": "Salads", "links": [] },
+          { "item": "Asparagus", "qty": "1.5 lbs", "for": "Mon dinner", "links": [] },
+          { "item": "Broccoli", "qty": "1.5 lbs", "for": "Tue stir-fry", "links": [] },
+          { "item": "Brussels sprouts", "qty": "1.5 lbs", "for": "Wed dinner", "links": [] },
+          { "item": "Bell peppers", "qty": "4", "for": "Tue stir-fry + Fri cauli rice", "links": [] },
+          { "item": "Cabbage", "qty": "1 head", "for": "Thu slaw", "links": [] },
+          { "item": "Cauliflower (riced)", "qty": "2 lbs", "for": "Fri dinner", "links": [] },
+          { "item": "Sweet potato", "qty": "1.5 lbs", "for": "Tue lunch", "links": [] },
+          { "item": "Cremini mushrooms", "qty": "12 oz", "for": "Wed breakfast + Thu steak", "links": [] },
+          { "item": "Cherry tomatoes", "qty": "1 pint", "for": "Mon tuna lunch", "links": [] },
+          { "item": "Berries", "qty": "12 oz", "for": "Fri yogurt", "links": [] },
+          { "item": "Lemon", "qty": "4", "for": "Dressings", "links": [] },
+          { "item": "Tuna in olive oil", "qty": "4 × 5 oz", "for": "Mon lunch", "links": [] },
+          { "item": "Fresh cod", "qty": "1 lb", "for": "Wed dinner", "links": [] },
+          { "item": "Beef sirloin", "qty": "1.5 lbs", "for": "Thu dinner + Fri leftover", "links": [] },
+          { "item": "Greek yogurt", "qty": "32 oz", "for": "Fri breakfast", "links": [] },
+          { "item": "Buckwheat groats", "qty": "1 lb", "for": "Mon breakfast", "links": [] }
+        ],
+        "costco": [
+          { "item": "Frozen shrimp (top-up if running low)", "qty": "as needed", "for": "Thu slaw", "links": [] },
+          { "item": "Chicken thighs (top-up bulk)", "qty": "as needed", "for": "Tue/Fri", "links": [] }
+        ],
+        "amazon_wf": [],
+        "pantry": ["Olive oil", "Garlic"]
+      }
+    },
+    "6": {
+      "title": "Week 6 grocery · shop Sat Jun 20 or Sun Jun 21 · Victory week 🎉",
+      "summary": "Final week — pork chops Friday victory dinner.",
+      "lists": {
+        "heb": [
+          { "item": "Large eggs", "qty": "1.5 dozen", "for": "Wed/Thu breakfasts", "links": [] },
+          { "item": "Avocados", "qty": "3", "for": "Mon lunch + snacks", "links": [] },
+          { "item": "Butter lettuce", "qty": "2 heads", "for": "Mon wraps", "links": [] },
+          { "item": "Romaine hearts", "qty": "1 pack", "for": "Thu Greek salad", "links": [] },
+          { "item": "Spinach", "qty": "16 oz", "for": "Thu dinner + Fri smoothie", "links": [] },
+          { "item": "Zucchini", "qty": "6", "for": "Mon zoodles + Wed skewers", "links": [] },
+          { "item": "Bell peppers", "qty": "3", "for": "Wed omelette", "links": [] },
+          { "item": "Carrots", "qty": "2 lbs", "for": "Wed turkey", "links": [] },
+          { "item": "Cauliflower", "qty": "2 heads", "for": "Tue mash", "links": [] },
+          { "item": "Mixed roasting veg", "qty": "2 lbs", "for": "Tue quinoa + Fri pork", "links": [] },
+          { "item": "Cucumber", "qty": "2", "for": "Thu salad + snacks", "links": [] },
+          { "item": "Cherry tomatoes", "qty": "1 pint", "for": "Thu salad", "links": [] },
+          { "item": "Red onion", "qty": "1", "for": "Thu salad", "links": [] },
+          { "item": "Berries", "qty": "12 oz", "for": "Mon oats", "links": [] },
+          { "item": "Banana", "qty": "2", "for": "Fri smoothie", "links": [] },
+          { "item": "Whole-grain bread (no sugar)", "qty": "1 loaf", "for": "Thu poached eggs", "links": [] },
+          { "item": "Sharp cheddar", "qty": "8 oz", "for": "Wed omelette", "links": [] },
+          { "item": "Ground turkey thigh", "qty": "1 lb", "for": "Mon wraps", "links": [] },
+          { "item": "Boneless chicken thighs", "qty": "1 lb", "for": "Tue dinner + Wed skewers", "links": [] },
+          { "item": "Fresh turkey thighs", "qty": "2 lbs", "for": "Wed + Thu dinner/lunch", "links": [] },
+          { "item": "Bone-in pork chops", "qty": "1.5 lbs", "for": "Fri 🎉 victory", "links": [] },
+          { "item": "Lentils", "qty": "1 lb (top-up if used)", "for": "Fri lunch", "links": [] },
+          { "item": "Steel-cut oats (top-up)", "qty": "as needed", "for": "Mon breakfast", "links": [] }
+        ],
+        "costco": [
+          { "item": "Frozen shrimp (top-up)", "qty": "as needed", "for": "Mon dinner + Thu", "links": [] }
+        ],
+        "amazon_wf": [],
+        "pantry": ["Olive oil", "Garlic", "Oregano"]
+      }
+    }
+  }
+}

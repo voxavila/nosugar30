@@ -1,0 +1,8 @@
+/* Minor polish on top of Tailwind CDN */
+html, body { -webkit-tap-highlight-color: transparent; }
+input[type="range"] { height: 28px; }
+.tab-btn.active { background: #059669; }
+.sugar-btn.active-yes { background: #059669; }
+.sugar-btn.active-no  { background: #e11d48; }
+.sugar-btn.active-na  { background: #475569; }
+[data-pane].hidden { display: none; }

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>No Sugar 30 — David</title>
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><text y='52' font-size='52'>🍋</text></svg>" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+
+  <header class="sticky top-0 z-30 bg-slate-950/90 backdrop-blur border-b border-slate-800">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div>
+        <h1 class="text-lg font-bold flex items-center gap-2">🍋 <span>No Sugar 30</span></h1>
+        <p class="text-xs text-slate-400" id="subtitle">May 18 – Jun 26, 2026 · 30 weekdays</p>
+      </div>
+      <nav class="flex gap-1 text-xs">
+        <button data-tab="today" class="tab-btn px-3 py-1.5 rounded-lg bg-emerald-600">Today</button>
+        <button data-tab="plan" class="tab-btn px-3 py-1.5 rounded-lg bg-slate-800">Plan</button>
+        <button data-tab="progress" class="tab-btn px-3 py-1.5 rounded-lg bg-slate-800">Progress</button>
+        <button data-tab="grocery" class="tab-btn px-3 py-1.5 rounded-lg bg-slate-800">Grocery</button>
+      </nav>
+    </div>
+    <div class="max-w-3xl mx-auto px-4 pb-3">
+      <div class="h-2 rounded-full bg-slate-800 overflow-hidden">
+        <div id="progressBar" class="h-full bg-gradient-to-r from-emerald-500 to-lime-400" style="width:0%"></div>
+      </div>
+      <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+        <span id="progressText">Day 0 of 30</span>
+        <span id="streakText">🔥 0 streak</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 py-5 space-y-6">
+
+    <!-- TODAY TAB -->
+    <section data-pane="today" class="space-y-4">
+      <div class="bg-slate-900 rounded-2xl p-4 border border-slate-800">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-base font-semibold" id="todayHeader">Today</h2>
+          <input id="dateInput" type="date" class="bg-slate-800 text-sm rounded-lg px-2 py-1 border border-slate-700" />
+        </div>
+        <div id="dayKindBadge" class="text-xs inline-block px-2 py-1 rounded-full mb-3"></div>
+        <div id="todayMeals" class="space-y-2 text-sm"></div>
+      </div>
+
+      <div class="bg-slate-900 rounded-2xl p-4 border border-slate-800 space-y-4">
+        <h2 class="text-base font-semibold">Log</h2>
+
+        <div class="flex items-center gap-3">
+          <label class="text-sm flex-1">Sugar-free today?</label>
+          <div class="flex gap-1">
+            <button data-sugar="yes" class="sugar-btn px-3 py-1.5 rounded-lg bg-slate-800 text-sm">✅ Yes</button>
+            <button data-sugar="no" class="sugar-btn px-3 py-1.5 rounded-lg bg-slate-800 text-sm">❌ No</button>
+            <button data-sugar="" class="sugar-btn px-3 py-1.5 rounded-lg bg-slate-800 text-sm">—</button>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <label class="text-sm flex-1" for="weight">Weight (lbs)</label>
+          <input id="weight" type="number" inputmode="decimal" step="0.1" class="bg-slate-800 rounded-lg px-3 py-1.5 w-28 text-right border border-slate-700" />
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <label class="text-sm" for="water">Water (cups, 8oz)</label>
+            <span id="waterVal" class="text-sm font-mono">0</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button data-water="-1" class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm">–</button>
+            <input id="water" type="range" min="0" max="16" value="0" class="flex-1 accent-emerald-500" />
+            <button data-water="+1" class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm">+</button>
+          </div>
+        </div>
+
+        <div>
+          <label class="text-sm block mb-1" for="notes">Notes · cravings · wins</label>
+          <textarea id="notes" rows="4" class="w-full bg-slate-800 rounded-lg px-3 py-2 text-sm border border-slate-700" placeholder="Crushed it / had a sugar craving at 3pm / weekend dinner was…"></textarea>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <span id="savedAt" class="text-xs text-slate-500">Not saved yet</span>
+          <button id="saveBtn" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-sm font-semibold">Save</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAN TAB -->
+    <section data-pane="plan" class="hidden space-y-4">
+      <div id="planContainer" class="space-y-6"></div>
+    </section>
+
+    <!-- PROGRESS TAB -->
+    <section data-pane="progress" class="hidden space-y-4">
+      <div class="bg-slate-900 rounded-2xl p-4 border border-slate-800">
+        <h2 class="text-base font-semibold mb-3">Weight</h2>
+        <canvas id="weightChart" height="160"></canvas>
+      </div>
+      <div class="bg-slate-900 rounded-2xl p-4 border border-slate-800">
+        <h2 class="text-base font-semibold mb-3">Water (last 14 days)</h2>
+        <canvas id="waterChart" height="160"></canvas>
+      </div>
+      <div class="bg-slate-900 rounded-2xl p-4 border border-slate-800">
+        <h2 class="text-base font-semibold mb-3">Calendar</h2>
+        <div id="calendarGrid" class="grid grid-cols-7 gap-1 text-center text-[11px]"></div>
+        <div class="flex flex-wrap gap-3 mt-3 text-xs text-slate-400">
+          <span><span class="inline-block w-3 h-3 rounded bg-emerald-500 align-middle"></span> Sugar-free</span>
+          <span><span class="inline-block w-3 h-3 rounded bg-rose-500 align-middle"></span> Slipped</span>
+          <span><span class="inline-block w-3 h-3 rounded bg-slate-700 align-middle"></span> Weekday — no log</span>
+          <span><span class="inline-block w-3 h-3 rounded bg-slate-900 border border-slate-700 align-middle"></span> Weekend</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- GROCERY TAB -->
+    <section data-pane="grocery" class="hidden space-y-4">
+      <div id="groceryContainer" class="space-y-4"></div>
+    </section>
+
+  </main>
+
+  <footer class="max-w-3xl mx-auto px-4 py-6 text-center text-xs text-slate-500">
+    Made with 🎯 by Jason · data lives on your Mac Studio
+  </footer>
+
+  <!-- Meal instructions modal -->
+  <div id="mealModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" id="modalBackdrop"></div>
+    <div class="relative w-full max-w-lg bg-slate-900 rounded-2xl border border-slate-700 max-h-[85vh] flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between px-4 pt-4 pb-2 border-b border-slate-800">
+        <div>
+          <div id="modalEmoji" class="text-2xl"></div>
+          <h3 id="modalTitle" class="text-base font-semibold mt-1"></h3>
+          <div id="modalMeta" class="text-xs text-slate-400 mt-0.5"></div>
+        </div>
+        <button id="modalClose" class="text-slate-400 hover:text-white text-2xl px-2">×</button>
+      </div>
+      <div class="overflow-y-auto px-4 pb-6 pt-3">
+        <div id="modalPortion" class="text-sm text-emerald-300 mb-3"></div>
+        <div id="modalNote" class="text-xs text-amber-300 mb-4 italic"></div>
+        <ol id="modalSteps" class="space-y-3 text-sm"></ol>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
