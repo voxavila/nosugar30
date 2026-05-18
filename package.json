@@ -1,0 +1,12 @@
+{
+  "name": "no-sugar-30",
+  "version": "1.0.0",
+  "description": "David's 30-day no-sugar challenge tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
